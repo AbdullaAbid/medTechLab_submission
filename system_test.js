@@ -1,0 +1,1 @@
+console.log("MedTech lab system:ready for devolpment!")
